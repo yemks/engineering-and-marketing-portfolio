@@ -1,0 +1,4 @@
+Manual validation checks:
+minor loss coefficient positive: True
+Reynolds number expected range: True
+All project scripts were executed directly and output files were generated.

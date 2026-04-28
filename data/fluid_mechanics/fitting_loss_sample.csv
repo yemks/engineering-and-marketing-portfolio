@@ -1,0 +1,9 @@
+flow_rate_lps,pipe_diameter_m,water_density_kg_m3,dynamic_viscosity_pa_s,fitting,measured_head_loss_m
+0.125,0.02,998,0.001002,sudden_contraction,0.4318635508652044
+0.142,0.02,998,0.001002,sudden_contraction,0.4835306007554137
+0.158,0.02,998,0.001002,sudden_contraction,0.5863554768084005
+0.176,0.02,998,0.001002,sudden_contraction,0.6843575336363303
+0.194,0.02,998,0.001002,sudden_contraction,0.7463896158603216
+0.211,0.02,998,0.001002,sudden_contraction,0.865089548130093
+0.229,0.02,998,0.001002,sudden_contraction,1.0118876185423034
+0.245,0.02,998,0.001002,sudden_contraction,1.125256361114846

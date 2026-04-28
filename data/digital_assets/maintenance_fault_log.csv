@@ -1,0 +1,81 @@
+ticket_id,asset_id,location,fault_type,severity,opened_at,closed_at,sla_target_hours,crm_source
+WO-1000,JCX-002,King's Cross,scheduled_maintenance,low,2026-03-04T03:00,2026-03-04T06:44,24,field_app
+WO-1001,JCX-007,Canary Wharf,content_not_updating,low,2026-02-25T12:00,2026-02-25T22:20,24,phone
+WO-1002,JCX-007,Canary Wharf,network_offline,medium,2026-03-24T20:00,2026-03-25T03:45,12,client_portal
+WO-1003,JCX-008,Liverpool Street,content_not_updating,low,2026-02-28T02:00,2026-02-28T07:51,24,phone
+WO-1004,JCX-002,King's Cross,scheduled_maintenance,medium,2026-03-06T03:00,2026-03-06T13:09,12,email
+WO-1005,JCX-003,Waterloo,screen_blackout,low,2026-03-27T16:00,2026-03-28T03:04,24,field_app
+WO-1006,JCX-002,King's Cross,media_player_fault,low,2026-02-21T04:00,2026-02-21T15:15,24,field_app
+WO-1007,JCX-003,Waterloo,network_offline,medium,2026-02-07T04:00,2026-02-07T08:40,12,email
+WO-1008,JCX-006,Stratford,screen_blackout,low,2026-02-15T17:00,2026-02-16T02:07,24,field_app
+WO-1009,JCX-006,Stratford,content_not_updating,medium,2026-03-20T03:00,2026-03-20T03:42,12,field_app
+WO-1010,JCX-002,King's Cross,content_not_updating,medium,2026-02-03T14:00,2026-02-04T05:28,12,field_app
+WO-1011,JCX-007,Canary Wharf,content_not_updating,medium,2026-02-06T02:00,2026-02-06T10:48,12,email
+WO-1012,JCX-001,Euston,network_offline,low,2026-03-09T12:00,2026-03-09T17:41,24,client_portal
+WO-1013,JCX-002,King's Cross,network_offline,low,2026-02-03T10:00,2026-02-03T13:24,24,field_app
+WO-1014,JCX-005,Paddington,network_offline,medium,2026-02-08T22:00,2026-02-09T06:47,12,field_app
+WO-1015,JCX-002,King's Cross,media_player_fault,low,2026-02-20T15:00,2026-02-20T21:11,24,field_app
+WO-1016,JCX-002,King's Cross,power_issue,low,2026-03-16T08:00,2026-03-16T16:03,24,field_app
+WO-1017,JCX-004,Victoria,network_offline,medium,2026-02-11T08:00,2026-02-11T13:53,12,phone
+WO-1018,JCX-001,Euston,network_offline,high,2026-02-21T21:00,2026-02-22T09:36,12,client_portal
+WO-1019,JCX-007,Canary Wharf,network_offline,low,2026-02-17T04:00,2026-02-17T15:41,24,phone
+WO-1020,JCX-008,Liverpool Street,network_offline,low,2026-02-28T04:00,2026-02-28T16:12,24,field_app
+WO-1021,JCX-002,King's Cross,power_issue,medium,2026-03-06T03:00,2026-03-06T03:46,12,field_app
+WO-1022,JCX-006,Stratford,screen_blackout,medium,2026-02-19T21:00,2026-02-20T13:00,12,field_app
+WO-1023,JCX-001,Euston,screen_blackout,low,2026-03-20T13:00,2026-03-21T03:47,24,phone
+WO-1024,JCX-005,Paddington,network_offline,high,2026-02-11T21:00,2026-02-12T10:26,12,field_app
+WO-1025,JCX-001,Euston,media_player_fault,medium,2026-02-19T01:00,2026-02-19T01:38,12,phone
+WO-1026,JCX-004,Victoria,content_not_updating,high,2026-02-17T21:00,2026-02-19T04:08,12,email
+WO-1027,JCX-003,Waterloo,screen_blackout,low,2026-03-30T13:00,2026-03-30T18:55,24,field_app
+WO-1028,JCX-008,Liverpool Street,screen_blackout,medium,2026-02-01T23:00,2026-02-02T06:12,12,field_app
+WO-1029,JCX-003,Waterloo,media_player_fault,medium,2026-02-08T12:00,2026-02-08T21:24,12,phone
+WO-1030,JCX-008,Liverpool Street,content_not_updating,low,2026-03-10T05:00,2026-03-10T07:04,24,email
+WO-1031,JCX-007,Canary Wharf,scheduled_maintenance,low,2026-02-19T23:00,2026-02-20T11:11,24,email
+WO-1032,JCX-005,Paddington,screen_blackout,high,2026-03-10T15:00,2026-03-11T04:06,12,field_app
+WO-1033,JCX-008,Liverpool Street,media_player_fault,medium,2026-03-31T11:00,2026-03-31T19:51,12,client_portal
+WO-1034,JCX-005,Paddington,power_issue,medium,2026-02-08T07:00,2026-02-08T21:31,12,email
+WO-1035,JCX-001,Euston,scheduled_maintenance,low,2026-03-26T12:00,2026-03-27T03:40,24,email
+WO-1036,JCX-001,Euston,screen_blackout,low,2026-02-03T06:00,2026-02-03T22:37,24,field_app
+WO-1037,JCX-007,Canary Wharf,media_player_fault,low,2026-03-16T12:00,2026-03-17T03:01,24,client_portal
+WO-1038,JCX-005,Paddington,network_offline,low,2026-03-03T07:00,2026-03-03T14:10,24,phone
+WO-1039,JCX-006,Stratford,power_issue,medium,2026-02-02T10:00,2026-02-02T10:30,12,field_app
+WO-1040,JCX-002,King's Cross,media_player_fault,medium,2026-02-26T09:00,2026-02-26T15:19,12,phone
+WO-1041,JCX-001,Euston,network_offline,low,2026-02-27T09:00,2026-02-27T19:26,24,field_app
+WO-1042,JCX-006,Stratford,scheduled_maintenance,low,2026-03-03T20:00,2026-03-04T10:41,24,phone
+WO-1043,JCX-005,Paddington,screen_blackout,low,2026-03-09T03:00,2026-03-09T11:52,24,field_app
+WO-1044,JCX-008,Liverpool Street,content_not_updating,high,2026-02-01T18:00,2026-02-02T21:49,12,field_app
+WO-1045,JCX-001,Euston,media_player_fault,medium,2026-03-24T03:00,2026-03-24T17:01,12,email
+WO-1046,JCX-005,Paddington,network_offline,high,2026-02-21T09:00,2026-02-21T20:30,12,email
+WO-1047,JCX-004,Victoria,network_offline,high,2026-03-28T22:00,2026-03-29T13:09,12,email
+WO-1048,JCX-006,Stratford,screen_blackout,low,2026-04-02T00:00,2026-04-02T17:11,24,field_app
+WO-1049,JCX-002,King's Cross,screen_blackout,low,2026-02-22T19:00,2026-02-23T11:38,24,client_portal
+WO-1050,JCX-002,King's Cross,screen_blackout,low,2026-03-09T06:00,2026-03-09T12:07,24,phone
+WO-1051,JCX-001,Euston,content_not_updating,low,2026-03-15T21:00,2026-03-16T06:09,24,field_app
+WO-1052,JCX-004,Victoria,media_player_fault,medium,2026-03-21T12:00,2026-03-21T21:45,12,client_portal
+WO-1053,JCX-001,Euston,content_not_updating,low,2026-03-05T13:00,2026-03-05T20:30,24,field_app
+WO-1054,JCX-001,Euston,screen_blackout,medium,2026-02-18T07:00,2026-02-18T09:26,12,client_portal
+WO-1055,JCX-001,Euston,media_player_fault,high,2026-03-14T17:00,2026-03-15T17:28,12,field_app
+WO-1056,JCX-006,Stratford,content_not_updating,low,2026-03-11T00:00,2026-03-11T06:32,24,field_app
+WO-1057,JCX-007,Canary Wharf,power_issue,low,2026-03-31T08:00,2026-03-31T08:30,24,email
+WO-1058,JCX-002,King's Cross,network_offline,low,2026-02-05T00:00,2026-02-05T00:30,24,email
+WO-1059,JCX-003,Waterloo,power_issue,low,2026-03-03T15:00,2026-03-03T21:21,24,email
+WO-1060,JCX-008,Liverpool Street,network_offline,medium,2026-03-20T21:00,2026-03-21T07:54,12,field_app
+WO-1061,JCX-007,Canary Wharf,content_not_updating,medium,2026-03-30T23:00,2026-03-31T09:11,12,field_app
+WO-1062,JCX-003,Waterloo,power_issue,low,2026-02-05T17:00,2026-02-06T05:56,24,client_portal
+WO-1063,JCX-002,King's Cross,media_player_fault,low,2026-03-28T11:00,2026-03-29T00:51,24,phone
+WO-1064,JCX-008,Liverpool Street,content_not_updating,high,2026-03-04T17:00,2026-03-05T11:04,12,field_app
+WO-1065,JCX-007,Canary Wharf,content_not_updating,low,2026-04-02T03:00,2026-04-02T05:55,24,phone
+WO-1066,JCX-005,Paddington,content_not_updating,medium,2026-03-04T14:00,2026-03-04T18:44,12,field_app
+WO-1067,JCX-005,Paddington,content_not_updating,medium,2026-03-14T02:00,2026-03-14T10:21,12,field_app
+WO-1068,JCX-008,Liverpool Street,screen_blackout,low,2026-02-09T17:00,2026-02-10T03:57,24,field_app
+WO-1069,JCX-004,Victoria,network_offline,medium,2026-03-17T01:00,2026-03-17T06:08,12,client_portal
+WO-1070,JCX-007,Canary Wharf,network_offline,low,2026-03-22T08:00,2026-03-22T17:21,24,email
+WO-1071,JCX-002,King's Cross,network_offline,low,2026-03-31T00:00,2026-03-31T12:59,24,field_app
+WO-1072,JCX-005,Paddington,content_not_updating,medium,2026-02-11T22:00,2026-02-12T01:53,12,email
+WO-1073,JCX-008,Liverpool Street,media_player_fault,high,2026-03-12T11:00,2026-03-13T04:13,12,field_app
+WO-1074,JCX-001,Euston,screen_blackout,medium,2026-02-08T17:00,2026-02-09T09:01,12,field_app
+WO-1075,JCX-007,Canary Wharf,content_not_updating,medium,2026-03-16T16:00,2026-03-16T17:44,12,email
+WO-1076,JCX-008,Liverpool Street,scheduled_maintenance,low,2026-03-04T06:00,2026-03-04T15:22,24,client_portal
+WO-1077,JCX-003,Waterloo,scheduled_maintenance,low,2026-03-14T09:00,2026-03-14T19:17,24,field_app
+WO-1078,JCX-006,Stratford,network_offline,high,2026-02-09T13:00,2026-02-10T05:01,12,phone
+WO-1079,JCX-007,Canary Wharf,screen_blackout,high,2026-03-24T14:00,2026-03-25T11:21,12,phone
